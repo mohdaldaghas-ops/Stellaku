@@ -1,0 +1,193 @@
+$ next dev --turbopack
+   ▲ Next.js 15.5.3 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://169.254.0.21:3000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 1514ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.4s
+ GET / 200 in 6471ms
+ GET / 200 in 1634ms
+ ⚠ Cross origin request detected from stellaku-4.lindy.site to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ✓ Compiled /favicon.ico in 498ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 833ms
+ ○ Compiling /auth ...
+ ✓ Compiled /auth in 1570ms
+ GET /auth 200 in 2012ms
+ ○ Compiling /anime ...
+ ✓ Compiled /anime in 619ms
+ GET /anime 200 in 935ms
+ ○ Compiling /live ...
+ ✓ Compiled /live in 630ms
+ GET /live 200 in 868ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 805ms
+ GET /settings 200 in 1111ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 852ms
+ GET /dashboard 200 in 1420ms
+ GET /anime 200 in 121ms
+ GET /live 200 in 126ms
+ GET /dashboard 200 in 103ms
+ GET /anime 200 in 101ms
+ GET /dashboard 200 in 107ms
+ GET /anime 200 in 120ms
+ GET /live 200 in 98ms
+ ○ Compiling /profile ...
+ ✓ Compiled /profile in 667ms
+ GET /profile 200 in 772ms
+ GET /settings 200 in 106ms
+ GET / 200 in 373ms
+ ✓ Compiled in 277ms
+ GET / 200 in 256ms
+ GET / 200 in 81ms
+ ○ Compiling /messages ...
+ ✓ Compiled /messages in 591ms
+ GET /messages 200 in 1018ms
+ GET /messages 200 in 208ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 314ms
+ GET /dashboard 200 in 645ms
+ GET /messages 200 in 92ms
+ GET /dashboard 200 in 89ms
+ GET /anime 200 in 224ms
+ GET /live 200 in 200ms
+ GET /messages 200 in 90ms
+ GET /profile 200 in 231ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 531ms
+ GET /login 200 in 998ms
+ ○ Compiling /signup ...
+ ✓ Compiled /signup in 517ms
+ GET /signup 200 in 613ms
+ GET /signup 200 in 211ms
+ ✓ Compiled /logout in 443ms
+ GET /logout 200 in 566ms
+ ✓ Compiled /discover in 456ms
+ GET /discover 200 in 779ms
+ ○ Compiling /shorts ...
+ ✓ Compiled /shorts in 515ms
+ GET /shorts 200 in 713ms
+ GET /dashboard 200 in 100ms
+ GET /anime 200 in 107ms
+ GET /live 200 in 104ms
+ GET /messages 200 in 101ms
+ GET /profile 200 in 103ms
+ GET /login 200 in 143ms
+ GET /signup 200 in 161ms
+ GET /logout 200 in 137ms
+ GET /discover 200 in 203ms
+ GET /shorts 200 in 183ms
+ GET /dashboard 200 in 106ms
+ GET /anime 200 in 90ms
+ GET /live 200 in 100ms
+ GET /shorts 200 in 216ms
+ GET /anime 200 in 105ms
+ GET /anime 200 in 269ms
+ GET /favicon.ico?favicon.bf3c9292.ico 200 in 367ms
+ GET /live 200 in 104ms
+ GET /messages 200 in 88ms
+ ✓ Compiled in 465ms
+ GET /signup 200 in 577ms
+ GET /messages 200 in 202ms
+ GET /profile 200 in 113ms
+ GET /anime 200 in 86ms
+ GET /dashboard 200 in 89ms
+ GET /shorts 200 in 200ms
+ GET /login 200 in 134ms
+ GET /logout 200 in 145ms
+ GET /discover 200 in 194ms
+ GET /discover 200 in 81ms
+ GET /profile 200 in 84ms
+ GET /messages 200 in 97ms
+ GET /live 200 in 87ms
+ GET /anime 200 in 94ms
+ GET /dashboard 200 in 83ms
+ GET /profile 200 in 103ms
+ GET /settings 200 in 115ms
+ GET /dashboard 200 in 99ms
+ GET /live 200 in 87ms
+ GET / 200 in 1168ms
+ GET / 200 in 649ms
+ ✓ Compiled in 393ms
+ GET / 200 in 342ms
+ GET / 200 in 104ms
+ ✓ Compiled in 454ms
+ ○ Compiling /shop ...
+ ✓ Compiled /shop in 723ms
+ GET /shop 200 in 1638ms
+ GET /live 200 in 607ms
+ GET /shop 200 in 214ms
+ GET /live 200 in 95ms
+ GET /shop 200 in 97ms
+ GET /dashboard 200 in 116ms
+ GET /messages 200 in 117ms
+ GET /dashboard 200 in 104ms
+ GET /anime 200 in 106ms
+ GET /live 200 in 82ms
+ GET /messages 200 in 92ms
+ GET /dashboard 200 in 168ms
+ GET /anime 200 in 117ms
+ GET /live 200 in 92ms
+ GET /shop 200 in 98ms
+ GET /profile 200 in 142ms
+ GET /settings 200 in 116ms
+ GET / 200 in 696ms
+ GET /profile 200 in 577ms
+ GET /profile 200 in 139ms
+ GET /messages 200 in 125ms
+ GET /anime 200 in 143ms
+ GET /profile 200 in 93ms
+ GET /settings 200 in 120ms
+ GET /dashboard 200 in 136ms
+ GET /live 200 in 99ms
+ GET /anime 200 in 97ms
+ GET /live 200 in 86ms
+ GET /shop 200 in 115ms
+ GET /dashboard 200 in 141ms
+ GET /live 200 in 128ms
+ GET /dashboard 200 in 286ms
+ GET /anime 200 in 129ms
+ GET /live 200 in 101ms
+ GET /messages 200 in 104ms
+ GET /profile 200 in 104ms
+ GET /dashboard 200 in 112ms
+ GET /profile 200 in 982ms
+ GET /messages 200 in 873ms
+ GET /profile 200 in 115ms
+ GET /profile 200 in 98ms
+ GET /live 200 in 109ms
+ GET /shop 200 in 143ms
+ GET /profile 200 in 106ms
+ GET /dashboard 200 in 106ms
+ GET /anime 200 in 111ms
+ GET /live 200 in 107ms
+ GET /messages 200 in 97ms
+ GET /profile 200 in 240ms
+ GET /dashboard 200 in 164ms
+ GET /profile 200 in 140ms
+ GET /settings 200 in 106ms
+ GET /dashboard 200 in 93ms
+ GET /anime 200 in 110ms
+ GET /live 200 in 104ms
+ GET /messages 200 in 94ms
+ GET /dashboard 200 in 106ms
+ ○ Compiling /_not-found/page ...
+ ✓ Compiled /_not-found/page in 926ms
+ GET /home/code/stellaku-source-code-only.tar.gz 404 in 1237ms
+ GET / 200 in 363ms
+ GET /stellaku-source-code-only.tar.gz 404 in 153ms
+ GET / 200 in 1046ms
+ GET /home/code 404 in 166ms
+ GET /admin 404 in 205ms
+ GET / 200 in 285ms
+ GET /dashboard 200 in 206ms
+ GET /dashboard 200 in 298ms
+ GET /dashboard 200 in 312ms
+ GET /home/code/stellaku-source-code-only.tar.gz 404 in 152ms
